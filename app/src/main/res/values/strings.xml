@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Kreeda Ankana</string>
+    <string name="welcome_msg">Welcome to Kreeda Ankana</string>
+    <string name="login_title">Sign In</string>
+    <string name="register_title">Create New Account</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password (min 6 chars)</string>
+    <string name="btn_login">Sign In</string>
+    <string name="btn_register">Create Account</string>
+    <string name="menu_calendar">Ground Calendar</string>
+    <string name="menu_booking">Book Slot</string>
+    <string name="menu_challenge">Challenge Board</string>
+    <string name="menu_score">Score Wall</string>
+    <string name="menu_profile">Team Profile</string>
+    <string name="logout">Logout</string>
+</resources>

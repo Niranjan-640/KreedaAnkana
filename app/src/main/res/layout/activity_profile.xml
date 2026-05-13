@@ -1,0 +1,88 @@
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Team Profile"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/editTeamName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Team Name"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/editCaptain"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Captain"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/editContact"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contact"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update Profile"
+            android:backgroundTint="@color/primary"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add Match History"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/editOpponent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Opponent Team"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/editMatchScore"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Result (e.g. Won 2-0)"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnAddHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add to History"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:nestedScrollingEnabled="false"/>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
